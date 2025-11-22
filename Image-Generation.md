@@ -1,6 +1,8 @@
 # Overview
 The following is exploring image generation via the new FAL model, the goal of this is to come up with prompts that achieve the following: 
 
+
+# Image Generation Topics 
 ## Characters
 characters are generated with a white background and are showcased. The goal here is to generate multiple types of characters in various styles and to add make sure they can be consistently generated in a way thats usable
 

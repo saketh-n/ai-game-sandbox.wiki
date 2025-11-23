@@ -9,6 +9,15 @@ characters are generated with a white background and are showcased. The goal her
 ## Backgrounds
 Backgrounds are generated and are well formed and rendered, the backgrounds encapsulate the world that the players will be playing in. What the exploration uncovers here is how many different styles can be generated and what are the optimal prompts
 
+Use a prompt like so: {
+  "prompt": "Generate a 2d platformer background, 8-bit graphics",
+  "image_size": "landscape_4_3",
+  "output_format": "png"
+}
+
+Example image: 
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/4d6c9d0d-8383-4a68-aa63-eeefda0f2da9" />
+
 ## Items
 Can items be generated and be consistent? The goal here is to generate items and see how well generated they are in various styles. 
 

@@ -21,6 +21,12 @@ Example image:
 ## Items
 Can items be generated and be consistent? The goal here is to generate items and see how well generated they are in various styles. 
 
+### Item prompt
+
+```
+Create a sprite sheet of collectabale items in the style of an 8-bit retro video game with a white background
+```
+
 # Test images
 
 ## Character

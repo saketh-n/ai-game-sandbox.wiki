@@ -32,4 +32,12 @@ Can items be generated and be consistent? The goal here is to generate items and
 <img width="1024" height="768" alt="Alpha Image 232 (2)" src="https://github.com/user-attachments/assets/397985f6-d680-4d4b-8ae1-8250e0d84d73" />
 
 
-
+## All in one Generation
+Its actually possible to prompt Flux 2 with JSON to get a single character sheet that contains a character walking
+```
+{
+  "prompt": "2D sprite sheet of a dog character wearing a space suit with helmet and oxygen tank, pixel art style for platformer game. Eight frames of walking animation cycle displayed side by side from left to right. Frame 1: neutral standing pose. Frame 2: left front leg lifting. Frame 3: left front leg fully lifted mid-step. Frame 4: left front leg descending, right front leg preparing. Frame 5: both front legs planted transition. Frame 6: right front leg lifting. Frame 7: right front leg fully lifted mid-step. Frame 8: right front leg descending, completing full walk cycle. Consistent character design across all frames with clear distinct poses. Clean white background, retro game sprite aesthetic, sharp pixel details, white and orange space suit with transparent helmet showing dog face, visible oxygen tank on back",
+  "style": "pixel art sprite sheet, 2D platformer game graphics, retro gaming aesthetic",
+  "additional_instructions": "Ensure perfect consistency in character design across all eight frames. Each frame should show clear progression of complete walking cycle with distinct leg positions and subtle space suit details. Frames arranged horizontally in sequence. Clean separation between frames. Wide horizontal composition to fit all 8 frames."
+}
+```

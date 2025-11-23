@@ -9,12 +9,32 @@ characters are generated with a white background and are showcased. The goal her
 ## Backgrounds
 Backgrounds are generated and are well formed and rendered, the backgrounds encapsulate the world that the players will be playing in. What the exploration uncovers here is how many different styles can be generated and what are the optimal prompts
 
-Use a prompt like so: {
-  "prompt": "Generate a 2d platformer background, 8-bit graphics",
-  "image_size": "landscape_4_3",
-  "output_format": "png"
-}
+### Prompt Template
 
+Here's the updated prompt instruction:
+```
+# Prompt instruction
+Focus on being specific about how the level looks like and give the image generator plenty of instruction around what to display. Focus on difficulty and how this will impact the platforms showcased. Be sure to be specific about dimensions, and use exact terms. 
+
+**Important constraints:**
+- The image should contain ONLY the background environment and platforms - no characters, players, enemies, or NPCs should be visible in the scene
+- All platforms must be static and fixed in their final state - the game engine does not support dynamic resizing, transformation, or visual effects on platforms during gameplay
+- Avoid specifying animated platform effects, growing/shrinking platforms, or any platform state changes (such as "crumbling" or "flickering" platforms that change appearance)
+- Visual indicators like cracks, wear, or damage patterns can be included for aesthetic purposes, but all platforms must remain fully solid and unchanged throughout gameplay
+- Any difficulty-related platform characteristics (size, spacing, positioning) should be conveyed through static geometric properties only
+
+example prompt template, output your response in a similar style: 
+```
+{
+  "theme" : "Space Adventure", 
+  "scene" : "Generate a 2d platformer background",
+  "style" : "2d platformer",
+  "difficulty" : "An easy platformer with wide platforms close together but with several gaps",
+  "level design" : "Showcase varying platforms that alternate different levels of height throughout the scene going left to right"
+}
+```
+
+```
 Example image: 
 <img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/4d6c9d0d-8383-4a68-aa63-eeefda0f2da9" />
 

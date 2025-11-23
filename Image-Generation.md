@@ -12,3 +12,15 @@ Backgrounds are generated and are well formed and rendered, the backgrounds enca
 ## Items
 Can items be generated and be consistent? The goal here is to generate items and see how well generated they are in various styles. 
 
+# Test images
+
+## Character
+<img width="1024" height="1024" alt="generated_1" src="https://github.com/user-attachments/assets/f26748fd-c0aa-4431-9601-72dc71d0b883" />
+
+## Sprite sheet
+<img width="623" height="814" alt="sprite_sheet" src="https://github.com/user-attachments/assets/c0a44944-d574-41cc-b85b-874fe80a175c" />
+
+<img width="1024" height="768" alt="Alpha Image 232 (2)" src="https://github.com/user-attachments/assets/397985f6-d680-4d4b-8ae1-8250e0d84d73" />
+
+
+
